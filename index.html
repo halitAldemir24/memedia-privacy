@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Privacy Policy — Memedia</title>
+<meta name="description" content="Privacy Policy for Memedia, a media sharing companion app." />
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f8f9fb;
+    --border: #e5e7eb;
+    --text: #111827;
+    --muted: #6b7280;
+    --accent: #16a34a;
+    --accent-soft: #ecfdf5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0b0d12;
+      --surface: #12151c;
+      --border: #1f2430;
+      --text: #e5e7eb;
+      --muted: #9aa3b2;
+      --accent: #4ade80;
+      --accent-soft: #0f2a1c;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 56px 24px 96px; }
+  header { margin-bottom: 40px; }
+  .brand {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 6px 12px; border-radius: 999px;
+    background: var(--accent-soft); color: var(--accent);
+    font-size: 13px; font-weight: 600; letter-spacing: 0.02em;
+  }
+  .brand::before {
+    content: ""; width: 8px; height: 8px; border-radius: 50%;
+    background: var(--accent);
+  }
+  h1 {
+    font-size: 36px; line-height: 1.2; margin: 18px 0 10px; letter-spacing: -0.02em;
+  }
+  .meta { color: var(--muted); font-size: 14px; margin: 0; }
+  .toc {
+    margin: 32px 0 40px; padding: 18px 20px;
+    background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+  }
+  .toc h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 0 0 10px; }
+  .toc ol { margin: 0; padding-left: 20px; }
+  .toc li { margin: 4px 0; }
+  .toc a { color: var(--text); text-decoration: none; }
+  .toc a:hover { color: var(--accent); }
+  section { margin: 40px 0; }
+  section h2 {
+    font-size: 22px; margin: 0 0 12px; letter-spacing: -0.01em;
+    scroll-margin-top: 24px;
+  }
+  section h3 { font-size: 16px; margin: 20px 0 6px; color: var(--muted); }
+  p { margin: 10px 0; }
+  ul { margin: 10px 0; padding-left: 22px; }
+  ul li { margin: 4px 0; }
+  a { color: var(--accent); }
+  code {
+    background: var(--surface); border: 1px solid var(--border);
+    padding: 1px 6px; border-radius: 6px; font-size: 0.92em;
+  }
+  table {
+    width: 100%; border-collapse: collapse; margin: 16px 0;
+    font-size: 14px;
+  }
+  th, td {
+    text-align: left; padding: 10px 12px;
+    border-bottom: 1px solid var(--border); vertical-align: top;
+  }
+  th { background: var(--surface); font-weight: 600; color: var(--muted); }
+  .callout {
+    margin: 18px 0; padding: 14px 16px;
+    background: var(--accent-soft); border-left: 3px solid var(--accent);
+    border-radius: 8px; font-size: 14.5px;
+  }
+  footer {
+    margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--border);
+    color: var(--muted); font-size: 13px; text-align: center;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="brand">Memedia</span>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Last updated: April 25, 2026 · Effective immediately</p>
+    </header>
+
+    <p>
+      This Privacy Policy explains how <strong>Memedia</strong> ("we," "our," or "the app") collects,
+      uses, and protects your information when you use our mobile application. Memedia is a personal
+      media sharing companion that helps you save, organize, and forward media (images, videos, links)
+      to your contacts via apps like WhatsApp. By using the app, you agree to the practices described
+      below.
+    </p>
+
+    <nav class="toc" aria-label="Table of contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#data">Information we collect</a></li>
+        <li><a href="#use">How we use your information</a></li>
+        <li><a href="#permissions">Device permissions</a></li>
+        <li><a href="#third-parties">Third-party services</a></li>
+        <li><a href="#retention">Data retention</a></li>
+        <li><a href="#rights">Your rights &amp; account deletion</a></li>
+        <li><a href="#children">Children's privacy</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#changes">Changes to this policy</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ol>
+    </nav>
+
+    <section id="data">
+      <h2>1. Information we collect</h2>
+      <p>To provide the app's features, we collect the following:</p>
+
+      <h3>Account information</h3>
+      <p>
+        When you sign in, we receive your <strong>email address</strong>, <strong>display name</strong>,
+        and a unique user identifier provided by the sign-in provider. This information is used solely to
+        authenticate your account and sync your data across devices.
+      </p>
+
+      <h3>Contacts you add to the app</h3>
+      <p>
+        Memedia includes an in-app contact list so you can quickly forward saved media to specific
+        people. When you tap a phone-book contact to add them to Memedia, the <strong>name and phone
+        number</strong> of that contact are saved to your private cloud storage under your own account.
+        We do <strong>not</strong> upload your entire phone book — only the contacts you explicitly choose
+        to add. Contacts you add are visible only to you.
+      </p>
+
+      <h3>Saved media and messages</h3>
+      <ul>
+        <li>Media items you save or share into the app (images, videos, links, captions)</li>
+        <li>The lightweight messaging history between you and the contacts you've added inside the app</li>
+        <li>Metadata such as source URL, author handle, thumbnails, and timestamps</li>
+      </ul>
+
+      <h3>Technical data</h3>
+      <p>
+        Standard platform-level information such as device model, OS version, and anonymous installation
+        identifiers may be processed by our service providers (Firebase, Google, Apple) to keep the app
+        running. Memedia does not include any third-party advertising or marketing SDKs.
+      </p>
+    </section>
+
+    <section id="use">
+      <h2>2. How we use your information</h2>
+      <ul>
+        <li>To authenticate you and keep your account secure</li>
+        <li>To sync your saved media, contacts, and messages across your devices</li>
+        <li>To allow you to forward content to external apps such as WhatsApp</li>
+        <li>To diagnose crashes and technical problems</li>
+        <li>To respond to your support requests</li>
+      </ul>
+      <p>
+        We do <strong>not</strong> sell your personal information, and we do not use it for advertising,
+        profiling, or any purpose unrelated to operating the app.
+      </p>
+    </section>
+
+    <section id="permissions">
+      <h2>3. Device permissions</h2>
+      <p>The app requests the following permissions on your device. You can grant or revoke any of
+      them at any time from your device settings.</p>
+      <table>
+        <thead>
+          <tr><th>Permission</th><th>Why it's used</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Contacts</td>
+            <td>To let you pick people from your phone book to add to Memedia's in-app contact list. Only contacts you explicitly tap are added; the rest stay on your device.</td>
+          </tr>
+          <tr>
+            <td>Photos / Media library</td>
+            <td>To attach images or videos from your gallery to a saved item or message.</td>
+          </tr>
+          <tr>
+            <td>Camera</td>
+            <td>Optional. To capture a new photo to attach to a saved item or message.</td>
+          </tr>
+          <tr>
+            <td>Microphone</td>
+            <td>Optional. Required by the system when recording video with audio.</td>
+          </tr>
+          <tr>
+            <td>Notifications</td>
+            <td>To inform you about background sharing/import progress.</td>
+          </tr>
+          <tr>
+            <td>Foreground service (Android)</td>
+            <td>To keep a media import or share task alive while it finishes in the background.</td>
+          </tr>
+          <tr>
+            <td>Internet</td>
+            <td>To sync your data with our cloud storage and load remote media (e.g., tweet previews).</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="third-parties">
+      <h2>4. Third-party services</h2>
+      <p>
+        We use a small number of trusted service providers. Each has its own privacy policy that governs
+        the data they process on our behalf.
+      </p>
+      <table>
+        <thead>
+          <tr><th>Service</th><th>Purpose</th><th>Policy</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Firebase Authentication</td>
+            <td>Sign-in and account management</td>
+            <td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Link</a></td>
+          </tr>
+          <tr>
+            <td>Cloud Firestore</td>
+            <td>Storing your saved items, contacts, and messages</td>
+            <td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Link</a></td>
+          </tr>
+          <tr>
+            <td>Firebase Storage</td>
+            <td>Storing media files (images, videos) you save</td>
+            <td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Link</a></td>
+          </tr>
+          <tr>
+            <td>Google Sign-In</td>
+            <td>Optional sign-in method</td>
+            <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Link</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="retention">
+      <h2>5. Data retention</h2>
+      <p>
+        We keep your account data for as long as your account is active. When you delete your account,
+        we remove your profile, saved items, contacts, messages, and uploaded files from our active
+        systems within a reasonable period. Backups may retain copies for a short additional window
+        before being overwritten in the normal course of business.
+      </p>
+    </section>
+
+    <section id="rights">
+      <h2>6. Your rights &amp; account deletion</h2>
+      <p>Depending on your jurisdiction (GDPR, CCPA, KVKK and similar laws), you have the right to:</p>
+      <ul>
+        <li>Access the personal data we hold about you</li>
+        <li>Correct inaccurate data</li>
+        <li>Request deletion of your data</li>
+        <li>Withdraw consent and stop using the app at any time</li>
+        <li>Request a copy of your data in a portable format</li>
+      </ul>
+      <div class="callout">
+        <strong>Account deletion:</strong> to delete your account and all associated data, email us
+        from the address registered to your account and we will process the request manually.
+      </div>
+    </section>
+
+    <section id="children">
+      <h2>7. Children's privacy</h2>
+      <p>
+        Memedia is not directed to children under 13 (or the minimum age required in your country).
+        We do not knowingly collect personal information from children. If you believe a child has
+        provided us with personal information, please contact us and we will delete it.
+      </p>
+    </section>
+
+    <section id="security">
+      <h2>8. Security</h2>
+      <p>
+        We rely on industry-standard security practices from our infrastructure providers, including
+        encrypted connections (HTTPS/TLS) for all data in transit, Firebase security rules to restrict
+        access to your data, and platform-level protections provided by iOS and Android. No method of
+        electronic storage or transmission is 100% secure, but we work to protect your data using
+        commercially reasonable safeguards.
+      </p>
+    </section>
+
+    <section id="changes">
+      <h2>9. Changes to this policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. When we make material changes, we will
+        update the "Last updated" date at the top of this page and, where appropriate, notify you inside
+        the app. Continued use of the app after the changes take effect constitutes acceptance of the
+        updated policy.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>10. Contact</h2>
+      <p>
+        If you have any questions, concerns, or requests regarding this Privacy Policy or your data,
+        please contact us at:
+      </p>
+      <p>
+        <strong>Email:</strong>
+        <a href="mailto:halyta7@gmail.com">halyta7@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 Memedia. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
